@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: fad825c340d4e4043bf2b6de02178b5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1580286564008585027
+    second: all_card_rect_0
+  - first:
+      213: 516972069613475239
+    second: all_card_rect_1
+  - first:
+      213: 177535137669115956
+    second: all_card_rect_2
+  - first:
+      213: 6542423451262913381
+    second: all_card_rect_3
+  - first:
+      213: 1697649487722880950
+    second: all_card_rect_4
+  - first:
+      213: 5122914290212342276
+    second: all_card_rect_5
+  - first:
+      213: -6943533686832828632
+    second: all_card_rect_6
+  - first:
+      213: -543749296323099216
+    second: all_card_rect_7
+  - first:
+      213: -1000942670222550774
+    second: all_card_rect_8
+  - first:
+      213: 7617328753345087388
+    second: all_card_rect_9
+  - first:
+      213: -3555934245785130283
+    second: all_card_rect_10
+  - first:
+      213: -3553152436340561364
+    second: all_card_rect_11
+  - first:
+      213: -314505143532693942
+    second: all_card_rect_12
+  - first:
+      213: 8620096948729531572
+    second: all_card_rect_13
+  - first:
+      213: 2741886239671048951
+    second: all_card_rect_14
+  - first:
+      213: 2637172075183883578
+    second: all_card_rect_15
+  - first:
+      213: 1280837037807645550
+    second: all_card_rect_16
+  - first:
+      213: -7779102867309870694
+    second: all_card_rect_17
+  - first:
+      213: -4261863845464559965
+    second: all_card_rect_18
+  - first:
+      213: 1014922931001199120
+    second: all_card_rect_19
+  - first:
+      213: -3313862470456416753
+    second: all_card_rect_20
+  - first:
+      213: -5520229469027437671
+    second: all_card_rect_21
+  - first:
+      213: 2269634733762157362
+    second: all_card_rect_22
+  - first:
+      213: -1202709904113049224
+    second: all_card_rect_23
+  - first:
+      213: 4234617317907571527
+    second: all_card_rect_24
+  - first:
+      213: -647666114654419641
+    second: all_card_rect_25
+  - first:
+      213: -1202173359490649170
+    second: all_card_rect_26
+  - first:
+      213: 567998972195737206
+    second: all_card_rect_27
+  - first:
+      213: -991071702448661712
+    second: all_card_rect_28
+  - first:
+      213: -8726816063334686834
+    second: all_card_rect_29
+  - first:
+      213: -5301024905718953553
+    second: all_card_rect_30
+  - first:
+      213: -8208334182954874530
+    second: all_card_rect_31
+  - first:
+      213: 516243943492640157
+    second: all_card_rect_32
+  - first:
+      213: -437414874650257318
+    second: all_card_rect_33
+  - first:
+      213: 1642107969144702057
+    second: all_card_rect_34
+  - first:
+      213: 1131734917142633358
+    second: all_card_rect_35
+  - first:
+      213: -6675621518069258561
+    second: all_card_rect_36
+  - first:
+      213: -5415778650770590254
+    second: all_card_rect_37
+  - first:
+      213: -3715383356448298763
+    second: all_card_rect_38
+  - first:
+      213: -6215843413974355421
+    second: all_card_rect_39
+  - first:
+      213: 6822963163658318280
+    second: all_card_rect_40
+  - first:
+      213: 5383386659900544405
+    second: all_card_rect_41
+  - first:
+      213: 1367978883590190738
+    second: all_card_rect_42
+  - first:
+      213: 4408492107755514296
+    second: all_card_rect_43
+  - first:
+      213: -5693320233230767411
+    second: all_card_rect_44
+  - first:
+      213: -3220078409407909015
+    second: all_card_rect_45
+  - first:
+      213: 101243343262126349
+    second: all_card_rect_46
+  - first:
+      213: 1518737401259886433
+    second: all_card_rect_47
+  - first:
+      213: -7907470466337450833
+    second: all_card_rect_48
+  - first:
+      213: -4958160955329823873
+    second: all_card_rect_49
+  - first:
+      213: 7377157497188643164
+    second: all_card_rect_50
+  - first:
+      213: 2189253923285420394
+    second: all_card_rect_51
+  - first:
+      213: 2417038787877558652
+    second: all_card_rect_52
+  - first:
+      213: 3819839684201160906
+    second: all_card_rect_53
+  - first:
+      213: -778884569749668945
+    second: all_card_rect_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: all_card_rect_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3316
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db812f42eb1b11ae0800000000000000
+      internalID: -1580286564008585027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_1
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 3316
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a51c18bb57ac2700800000000000000
+      internalID: 516972069613475239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_2
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 3316
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430faef544bb67200800000000000000
+      internalID: 177535137669115956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_3
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 3316
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b06b6377b5bca50800000000000000
+      internalID: 6542423451262913381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_4
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 3316
+        width: 211
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf98dce6334f8710800000000000000
+      internalID: 1697649487722880950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_5
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3040
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a01e2976f381740800000000000000
+      internalID: 5122914290212342276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_6
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 3040
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fee5676ec93af90800000000000000
+      internalID: -6943533686832828632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_7
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 3040
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b50bc955e63478f0800000000000000
+      internalID: -543749296323099216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_8
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 3040
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a099ad4d1ffeb12f0800000000000000
+      internalID: -1000942670222550774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_9
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 3040
+        width: 211
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97c080942036b960800000000000000
+      internalID: 7617328753345087388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2763
+        width: 210
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5daa453c4a8c6aec0800000000000000
+      internalID: -3555934245785130283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_11
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 2763
+        width: 210
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a6b1f3faaa0bec0800000000000000
+      internalID: -3553152436340561364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_12
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 2763
+        width: 210
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4653bffc37a2abf0800000000000000
+      internalID: -314505143532693942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2487
+        width: 210
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcc37ee08cb0a770800000000000000
+      internalID: 8620096948729531572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_14
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 2487
+        width: 210
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fadf1202032d0620800000000000000
+      internalID: 2741886239671048951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_15
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 2487
+        width: 210
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a354ae0b70e199420800000000000000
+      internalID: 2637172075183883578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_16
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 2487
+        width: 210
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6330bdef7276c110800000000000000
+      internalID: 1280837037807645550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_17
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 2487
+        width: 211
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91c5ca58231b0490800000000000000
+      internalID: -7779102867309870694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_18
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2211
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae2102b961dad4c0800000000000000
+      internalID: -4261863845464559965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_19
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 2211
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a89b8470bb51e00800000000000000
+      internalID: 1014922931001199120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_20
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 2211
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0662f504abc202d0800000000000000
+      internalID: -3313862470456416753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_21
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 2211
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993f9fb9b843463b0800000000000000
+      internalID: -5520229469027437671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_22
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 2211
+        width: 211
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b18cbe3cc5f7f10800000000000000
+      internalID: 2269634733762157362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_23
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1935
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8716f75e6bd1f4fe0800000000000000
+      internalID: -1202709904113049224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_24
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1935
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7432991c30264ca30800000000000000
+      internalID: 4234617317907571527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_25
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1935
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74547f6a9170307f0800000000000000
+      internalID: -647666114654419641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_26
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1659
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea33f1de2b5015fe0800000000000000
+      internalID: -1202173359490649170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_27
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1659
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e838a4e00f1e700800000000000000
+      internalID: 567998972195737206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_28
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1659
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b1b9c99810f32f0800000000000000
+      internalID: -991071702448661712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_29
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1659
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f53cce60f14e680800000000000000
+      internalID: -8726816063334686834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_30
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1659
+        width: 211
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa98f1d2fe9fe66b0800000000000000
+      internalID: -5301024905718953553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_31
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1383
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59474bdc83261e80800000000000000
+      internalID: -8208334182954874530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_32
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1383
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d5355a1211a2700800000000000000
+      internalID: 516243943492640157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_33
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1383
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58dff03d7dfde9f0800000000000000
+      internalID: -437414874650257318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_34
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1383
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96445b76f70f9c610800000000000000
+      internalID: 1642107969144702057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_35
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1383
+        width: 211
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b513439eab4bf00800000000000000
+      internalID: 1131734917142633358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_36
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1107
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb62788299d6b53a0800000000000000
+      internalID: -6675621518069258561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_37
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1107
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5bcaad20a47d4b0800000000000000
+      internalID: -5415778650770590254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_38
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1107
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f82082b58e407cc0800000000000000
+      internalID: -3715383356448298763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_39
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 831
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3227b921953ecb9a0800000000000000
+      internalID: -6215843413974355421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_40
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 831
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1fd6509d800be50800000000000000
+      internalID: 6822963163658318280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_41
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 831
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595d2ff05a1a5ba40800000000000000
+      internalID: 5383386659900544405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_42
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 831
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296f0a8fb890cf210800000000000000
+      internalID: 1367978883590190738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_43
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 831
+        width: 211
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b961edf63c1e2d30800000000000000
+      internalID: 4408492107755514296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_44
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 555
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca6cb199634df0b0800000000000000
+      internalID: -5693320233230767411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_45
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 555
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96336525fbbff43d0800000000000000
+      internalID: -3220078409407909015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_46
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 555
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d011307c840b76100800000000000000
+      internalID: 101243343262126349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_47
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 555
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167023dae93a31510800000000000000
+      internalID: 1518737401259886433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_48
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 555
+        width: 211
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa45016a185034290800000000000000
+      internalID: -7907470466337450833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_49
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 279
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bba5e61e2113bb0800000000000000
+      internalID: -4958160955329823873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_50
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 279
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51f90868ade06660800000000000000
+      internalID: 7377157497188643164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_51
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 279
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69ce8418dac16e10800000000000000
+      internalID: 2189253923285420394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_52
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 210
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7958c7b8fb0b8120800000000000000
+      internalID: 2417038787877558652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_53
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 2
+        width: 210
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac020c354fbc20530800000000000000
+      internalID: 3819839684201160906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_card_rect_54
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 2
+        width: 210
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabb90b4c98d035f0800000000000000
+      internalID: -778884569749668945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      all_card_rect_0: -1580286564008585027
+      all_card_rect_1: 516972069613475239
+      all_card_rect_10: -3555934245785130283
+      all_card_rect_11: -3553152436340561364
+      all_card_rect_12: -314505143532693942
+      all_card_rect_13: 8620096948729531572
+      all_card_rect_14: 2741886239671048951
+      all_card_rect_15: 2637172075183883578
+      all_card_rect_16: 1280837037807645550
+      all_card_rect_17: -7779102867309870694
+      all_card_rect_18: -4261863845464559965
+      all_card_rect_19: 1014922931001199120
+      all_card_rect_2: 177535137669115956
+      all_card_rect_20: -3313862470456416753
+      all_card_rect_21: -5520229469027437671
+      all_card_rect_22: 2269634733762157362
+      all_card_rect_23: -1202709904113049224
+      all_card_rect_24: 4234617317907571527
+      all_card_rect_25: -647666114654419641
+      all_card_rect_26: -1202173359490649170
+      all_card_rect_27: 567998972195737206
+      all_card_rect_28: -991071702448661712
+      all_card_rect_29: -8726816063334686834
+      all_card_rect_3: 6542423451262913381
+      all_card_rect_30: -5301024905718953553
+      all_card_rect_31: -8208334182954874530
+      all_card_rect_32: 516243943492640157
+      all_card_rect_33: -437414874650257318
+      all_card_rect_34: 1642107969144702057
+      all_card_rect_35: 1131734917142633358
+      all_card_rect_36: -6675621518069258561
+      all_card_rect_37: -5415778650770590254
+      all_card_rect_38: -3715383356448298763
+      all_card_rect_39: -6215843413974355421
+      all_card_rect_4: 1697649487722880950
+      all_card_rect_40: 6822963163658318280
+      all_card_rect_41: 5383386659900544405
+      all_card_rect_42: 1367978883590190738
+      all_card_rect_43: 4408492107755514296
+      all_card_rect_44: -5693320233230767411
+      all_card_rect_45: -3220078409407909015
+      all_card_rect_46: 101243343262126349
+      all_card_rect_47: 1518737401259886433
+      all_card_rect_48: -7907470466337450833
+      all_card_rect_49: -4958160955329823873
+      all_card_rect_5: 5122914290212342276
+      all_card_rect_50: 7377157497188643164
+      all_card_rect_51: 2189253923285420394
+      all_card_rect_52: 2417038787877558652
+      all_card_rect_53: 3819839684201160906
+      all_card_rect_54: -778884569749668945
+      all_card_rect_6: -6943533686832828632
+      all_card_rect_7: -543749296323099216
+      all_card_rect_8: -1000942670222550774
+      all_card_rect_9: 7617328753345087388
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

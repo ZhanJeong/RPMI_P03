@@ -1,0 +1,1549 @@
+fileFormatVersion: 2
+guid: ac95024eca4672f4dafb3cae2785db92
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6823417383104265220
+    second: uno_cards_0
+  - first:
+      213: 8221416185223817903
+    second: uno_cards_1
+  - first:
+      213: -8227440446094635221
+    second: uno_cards_2
+  - first:
+      213: -314073112486302772
+    second: uno_cards_3
+  - first:
+      213: -1977970978147301510
+    second: uno_cards_4
+  - first:
+      213: -7423970988430807046
+    second: uno_cards_5
+  - first:
+      213: 7267891350233016559
+    second: uno_cards_6
+  - first:
+      213: 2231438798859874791
+    second: uno_cards_7
+  - first:
+      213: -6642019514575477604
+    second: uno_cards_8
+  - first:
+      213: 174633028428331886
+    second: uno_cards_9
+  - first:
+      213: 8296382400876294043
+    second: uno_cards_10
+  - first:
+      213: 3023150407810915582
+    second: uno_cards_11
+  - first:
+      213: 1417701747218245434
+    second: uno_cards_12
+  - first:
+      213: 7419664393240204921
+    second: uno_cards_13
+  - first:
+      213: 1978582405852010536
+    second: uno_cards_14
+  - first:
+      213: 5051689436473764655
+    second: uno_cards_15
+  - first:
+      213: 8408424480496117551
+    second: uno_cards_16
+  - first:
+      213: 1533072419109951466
+    second: uno_cards_17
+  - first:
+      213: 7187159935371087806
+    second: uno_cards_18
+  - first:
+      213: -214577257886580949
+    second: uno_cards_19
+  - first:
+      213: -3375155763210958837
+    second: uno_cards_20
+  - first:
+      213: 4499313661682784130
+    second: uno_cards_21
+  - first:
+      213: 398589004487879488
+    second: uno_cards_22
+  - first:
+      213: -8944485271849762256
+    second: uno_cards_23
+  - first:
+      213: 7115812878767487387
+    second: uno_cards_24
+  - first:
+      213: 6577456460790110134
+    second: uno_cards_25
+  - first:
+      213: 360004005606546299
+    second: uno_cards_26
+  - first:
+      213: -60342787411004919
+    second: uno_cards_27
+  - first:
+      213: 5162637351876131524
+    second: uno_cards_28
+  - first:
+      213: 4556747400464697548
+    second: uno_cards_29
+  - first:
+      213: 4330698900340952692
+    second: uno_cards_30
+  - first:
+      213: -4445841658350910153
+    second: uno_cards_31
+  - first:
+      213: -525138161612606509
+    second: uno_cards_32
+  - first:
+      213: -2411412367298247902
+    second: uno_cards_33
+  - first:
+      213: -5775072005051157837
+    second: uno_cards_34
+  - first:
+      213: 2527185256147412068
+    second: uno_cards_35
+  - first:
+      213: 7810795720254856211
+    second: uno_cards_36
+  - first:
+      213: 7500455949112905880
+    second: uno_cards_37
+  - first:
+      213: 3289354829240825502
+    second: uno_cards_38
+  - first:
+      213: 8556738366006317502
+    second: uno_cards_39
+  - first:
+      213: -9054181346775742009
+    second: uno_cards_40
+  - first:
+      213: -627853427052292224
+    second: uno_cards_41
+  - first:
+      213: 8791401763493503027
+    second: uno_cards_42
+  - first:
+      213: 2100300197499696693
+    second: uno_cards_43
+  - first:
+      213: 6478382249811463953
+    second: uno_cards_44
+  - first:
+      213: -4424153968053728815
+    second: uno_cards_45
+  - first:
+      213: -3396326441763621408
+    second: uno_cards_46
+  - first:
+      213: 7735406854123321297
+    second: uno_cards_47
+  - first:
+      213: -3891914244499309504
+    second: uno_cards_48
+  - first:
+      213: -5878714911432217615
+    second: uno_cards_49
+  - first:
+      213: 5632990660289136297
+    second: uno_cards_50
+  - first:
+      213: -7764019411146616581
+    second: uno_cards_51
+  - first:
+      213: -2598651929169686403
+    second: uno_cards_52
+  - first:
+      213: -253714905752794091
+    second: uno_cards_53
+  - first:
+      213: 5265178907137201476
+    second: uno_cards_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: uno_cards_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1111
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf348d5ca0a5e41a0800000000000000
+      internalID: -6823417383104265220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_1
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1111
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faaa9e62676581270800000000000000
+      internalID: 8221416185223817903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1111
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f09df418242dd80800000000000000
+      internalID: -8227440446094635221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccba0c01b2034abf0800000000000000
+      internalID: -314073112486302772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_4
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a778f7700e5dc84e0800000000000000
+      internalID: -1977970978147301510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_5
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affa6cb48b1c8f890800000000000000
+      internalID: -7423970988430807046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_6
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8e5c41dacbcd460800000000000000
+      internalID: 7267891350233016559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_7
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e13110d3c9a7fe10800000000000000
+      internalID: 2231438798859874791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_8
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c942482417ec2d3a0800000000000000
+      internalID: -6642019514575477604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_9
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b758960db6c6200800000000000000
+      internalID: 174633028428331886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_10
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fa80566dba22370800000000000000
+      internalID: 8296382400876294043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_11
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc9520574364f920800000000000000
+      internalID: 3023150407810915582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_12
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37e4605a30bca310800000000000000
+      internalID: 1417701747218245434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_13
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97652bf5471f7f660800000000000000
+      internalID: 7419664393240204921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_14
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82895a31736557b10800000000000000
+      internalID: 1978582405852010536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_15
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 834
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bac9807c43b1640800000000000000
+      internalID: 5051689436473764655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f276ba8e389b0b470800000000000000
+      internalID: 8408424480496117551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_17
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae75ffb1e31964510800000000000000
+      internalID: 1533072419109951466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_18
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf86bbc1ebedb360800000000000000
+      internalID: 7187159935371087806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_19
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ffaceee1ba50df0800000000000000
+      internalID: -214577257886580949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_20
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08c23837b90921d0800000000000000
+      internalID: -3375155763210958837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_21
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2871aa9dfe5c07e30800000000000000
+      internalID: 4499313661682784130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_22
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b60e77692188500800000000000000
+      internalID: 398589004487879488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_23
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0328ea0090eced380800000000000000
+      internalID: -8944485271849762256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_24
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99f51fac1270c260800000000000000
+      internalID: 7115812878767487387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_25
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b71efe5dc1d74b50800000000000000
+      internalID: 6577456460790110134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_26
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b55e75cbdfef400800000000000000
+      internalID: 360004005606546299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_27
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9023c97fd8e992ff0800000000000000
+      internalID: -60342787411004919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_28
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 557
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca7db6915f55a740800000000000000
+      internalID: 5162637351876131524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc802e73e91dc3f30800000000000000
+      internalID: 4556747400464697548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_30
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e4fff64bbb91c30800000000000000
+      internalID: 4330698900340952692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_31
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7354c5a11923d42c0800000000000000
+      internalID: -4445841658350910153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_32
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d33413df9556b8f0800000000000000
+      internalID: -525138161612606509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_33
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22344386a31f88ed0800000000000000
+      internalID: -2411412367298247902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_34
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b27f9aeb92dadfa0800000000000000
+      internalID: -5775072005051157837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_35
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4646542d99d521320800000000000000
+      internalID: 2527185256147412068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_36
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c9eeef255856c60800000000000000
+      internalID: 7810795720254856211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_37
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890175452f8f61860800000000000000
+      internalID: 7500455949112905880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_38
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e967d191ac226ad20800000000000000
+      internalID: 3289354829240825502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_39
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb153c55534afb670800000000000000
+      internalID: 8556738366006317502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_40
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9c6754906195280800000000000000
+      internalID: -9054181346775742009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_41
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 280
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087598572aa6947f0800000000000000
+      internalID: -627853427052292224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330e5c63355510a70800000000000000
+      internalID: 8791401763493503027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_43
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536f6a9d6e3c52d10800000000000000
+      internalID: 2100300197499696693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_44
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f453f0556d7e950800000000000000
+      internalID: 6478382249811463953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_45
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9c58ef76f3a92c0800000000000000
+      internalID: -4424153968053728815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_46
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5b9618813ddd0d0800000000000000
+      internalID: -3396326441763621408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_47
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d77425cc8fa95b60800000000000000
+      internalID: 7735406854123321297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_48
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cf5586d942df9c0800000000000000
+      internalID: -3891914244499309504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_49
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb6a405feb9a6ea0800000000000000
+      internalID: -5878714911432217615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_50
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a680a129276c2e40800000000000000
+      internalID: 5632990660289136297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_51
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf05e592b79a04490800000000000000
+      internalID: -7764019411146616581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_52
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7015f2b6dbbfebd0800000000000000
+      internalID: -2598651929169686403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_53
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c026033af9a7cf0800000000000000
+      internalID: -253714905752794091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uno_cards_54
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 3
+        width: 184
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445dac6e15ca11940800000000000000
+      internalID: 5265178907137201476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2fa3bafc0f6f3504ab07fbda4015a7d5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":13.0,"y":5.0},"gridSpriteSize":{"x":184.0,"y":267.0},"gridSpriteOffset":{"x":0.0,"y":22.0},"gridSpritePadding":{"x":0.0,"y":10.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      uno_cards_0: -6823417383104265220
+      uno_cards_1: 8221416185223817903
+      uno_cards_10: 8296382400876294043
+      uno_cards_11: 3023150407810915582
+      uno_cards_12: 1417701747218245434
+      uno_cards_13: 7419664393240204921
+      uno_cards_14: 1978582405852010536
+      uno_cards_15: 5051689436473764655
+      uno_cards_16: 8408424480496117551
+      uno_cards_17: 1533072419109951466
+      uno_cards_18: 7187159935371087806
+      uno_cards_19: -214577257886580949
+      uno_cards_2: -8227440446094635221
+      uno_cards_20: -3375155763210958837
+      uno_cards_21: 4499313661682784130
+      uno_cards_22: 398589004487879488
+      uno_cards_23: -8944485271849762256
+      uno_cards_24: 7115812878767487387
+      uno_cards_25: 6577456460790110134
+      uno_cards_26: 360004005606546299
+      uno_cards_27: -60342787411004919
+      uno_cards_28: 5162637351876131524
+      uno_cards_29: 4556747400464697548
+      uno_cards_3: -314073112486302772
+      uno_cards_30: 4330698900340952692
+      uno_cards_31: -4445841658350910153
+      uno_cards_32: -525138161612606509
+      uno_cards_33: -2411412367298247902
+      uno_cards_34: -5775072005051157837
+      uno_cards_35: 2527185256147412068
+      uno_cards_36: 7810795720254856211
+      uno_cards_37: 7500455949112905880
+      uno_cards_38: 3289354829240825502
+      uno_cards_39: 8556738366006317502
+      uno_cards_4: -1977970978147301510
+      uno_cards_40: -9054181346775742009
+      uno_cards_41: -627853427052292224
+      uno_cards_42: 8791401763493503027
+      uno_cards_43: 2100300197499696693
+      uno_cards_44: 6478382249811463953
+      uno_cards_45: -4424153968053728815
+      uno_cards_46: -3396326441763621408
+      uno_cards_47: 7735406854123321297
+      uno_cards_48: -3891914244499309504
+      uno_cards_49: -5878714911432217615
+      uno_cards_5: -7423970988430807046
+      uno_cards_50: 5632990660289136297
+      uno_cards_51: -7764019411146616581
+      uno_cards_52: -2598651929169686403
+      uno_cards_53: -253714905752794091
+      uno_cards_54: 5265178907137201476
+      uno_cards_6: 7267891350233016559
+      uno_cards_7: 2231438798859874791
+      uno_cards_8: -6642019514575477604
+      uno_cards_9: 174633028428331886
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
