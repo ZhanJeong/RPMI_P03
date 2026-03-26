@@ -23,6 +23,10 @@ public class PlayerCard : MonoBehaviour
 
     private void OnMouseDown()
     {
-        print("click");
+        GetComponent<SpriteRenderer>().sortingLayerName = "Selected Cards";
+    }
+    private void OnMouseUp()
+    {
+        GetComponent<SpriteRenderer>().sortingLayerName = "Default";
     }
 }
